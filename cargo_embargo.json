@@ -1,0 +1,23 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_thiserror-impl_license": "external_rust_crates_thiserror-impl-1_license",
+    "external_rust_crates_thiserror_license": "external_rust_crates_thiserror-1_license",
+    "libthiserror": "libthiserror_1",
+    "libthiserror_impl": "libthiserror_impl_1"
+  },
+  "package": {
+    "thiserror": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    },
+    "thiserror-impl": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ]
+    }
+  }
+}
